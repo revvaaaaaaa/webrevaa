@@ -1,0 +1,8 @@
+.promo-hover{
+    transition: 0.3s;
+}
+
+.promo-hover:hover{
+    transform: scale(1.105);
+    transition: 0.3s;
+}
